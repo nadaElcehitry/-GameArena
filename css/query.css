@@ -1,0 +1,205 @@
+/* start of media query */
+
+@media (max-width: 35rem) {
+    .header .pad {
+        padding-top: 40px;
+    }
+
+    h1 {
+        font-size: 1.875rem;
+    }
+
+    .header p {
+        font-size: 0.75rem;
+
+    }
+
+    .hero-image img {
+        aspect-ratio: 16/9;
+    }
+
+    .arrow .view-all {
+        font-size: 12px;
+    }
+
+    h2 {
+        font-size: 40px;
+
+    }
+
+    .what h3 {
+        font-size: 1.5rem;
+    }
+
+    .what h3 p {
+        font-size: 1.5rem;
+
+    }
+
+    section .title span {
+        font-size: 12px;
+    }
+
+    .title p {
+        font-size: 18px;
+    }
+
+    .content .bottom span {
+        font-size: 1.125rem;
+        color: var(--main-color);
+        transform: translateY(-40%) translateX(20%) rotate(90deg);
+
+    }
+      section .title span::after {
+        position: absolute;
+        top: 40%;
+        left: 18%;
+
+    }
+
+}
+
+@media (min-width: 48rem) {
+    .header {
+        background-attachment: fixed;
+    }
+
+    .header h1 {
+        font-size: 3.125rem;
+    }
+
+    .header p {
+        font-size: 1.05rem;
+    }
+
+    .hero-image img {
+        aspect-ratio: 13/9;
+    }
+
+    .shiny-btn {
+        font-size: 1.125rem;
+    }
+
+    section .title span::before {
+        position: absolute;
+        top: 40%;
+        left: 60%;
+
+    }
+
+    section .title span::after {
+        position: absolute;
+        top: 40%;
+        left: 31%;
+
+    }
+
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .what h3 {
+        font-size: 1.5rem;
+    }
+
+    .what h3 p {
+        font-size: 1.5rem;
+
+    }
+
+
+}
+
+
+
+@media (min-width: 62rem) {
+
+    h1 {
+        font-size: 5.75em;
+    }
+
+    .header p {
+        color: var(--color-gray);
+        font-size: 1rem;
+
+    }
+
+    .m-w-6 {
+        max-width: 40.625rem;
+    }
+
+    .custom {
+
+        position: absolute;
+        bottom: -1.5rem;
+        left: -5px;
+    }
+
+    section .title span::before {
+        position: absolute;
+        top: 40%;
+        left: 57.3%;
+
+    }
+
+    section .title span::after {
+        position: absolute;
+        top: 37%;
+        left: 35.5%;
+
+    }
+
+}
+
+@media screen and (min-width: 75rem) {
+    .header h1 {
+        font-size: 3.75rem;
+    }
+
+    .header p {
+        font-size: 1.125rem;
+    }
+
+    .custom {
+
+        position: absolute;
+        bottom: 1.5rem;
+        left: -5px;
+    }
+
+    .hero-image img {
+        aspect-ratio: 13/9;
+    }
+
+    section .title span::before {
+        position: absolute;
+        top: 45%;
+        left: 55.5%;
+        transform: translateY(-50%);
+    }
+
+    section .title span::after {
+        position: absolute;
+        top: 41%;
+        left: 40%;
+        rotate: 180deg;
+    }
+
+    .what h3 {
+        font-size: 2.8rem;
+    }
+
+    .what h3 p {
+        font-size: 2.8rem;
+
+        color: var(--main-color);
+    }
+
+    h2 {
+
+        font-size: 3rem;
+
+    }
+
+}

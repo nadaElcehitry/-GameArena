@@ -1,0 +1,713 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h4,
+h6 {
+    font-family: "Days One", sans-serif;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Chakra Petch", sans-serif;
+}
+
+body::selection {
+    background-color: #cbfe1c;
+    color: black;
+}
+
+:root {
+    --main-color: #CBFE1C;
+    --second-color: #f1f1f1;
+    --color-dark: #0b0e13;
+    --bg-color-main: #0B0E13;
+    --color-gray-border: oklch(27.8% .033 256.848);
+    --color-gray: oklch(87.2% .01 258.338);
+    --bg-color: #0B0E13;
+    --color-gray-400:oklch(70.7% .022 261.325);
+    
+}
+
+.bg-dark-c {
+    background-color: var(--bg-color);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.py-8 {
+    padding-block: 5rem;
+}
+
+/*----------------------------------->  */
+
+i {
+    color: var(--main-color);
+}
+
+.navbar_brand {
+    color: var(--main-color);
+    font-size: 1.25rem;
+
+}
+
+.navbar {
+    border-bottom: 1px solid var(--color-gray-border);
+}
+
+.nav-item .nav-link.active {
+    color: var(--main-color);
+    letter-spacing: 0.0125rem;
+
+}
+
+.nav-item .nav-link {
+    color: var(--second-color);
+    letter-spacing: 0.0125rem;
+    transition: all 0.3s;
+}
+
+.nav-item .nav-link:hover {
+    color: var(--main-color);
+}
+
+nav span i {
+    color: white;
+    transition: all 0.3s;
+    opacity: 1;
+}
+
+nav span i:hover {
+    color: var(--main-color);
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler-icon:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
+
+
+ .navbar-toggler:hover .fa-bars {
+    color: var(--main-color);
+}
+
+/* start of button  */
+.shiny-btn {
+    cursor: pointer;
+    font-size: 12px;
+    display: block;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.shiny-btn::before {
+    content: "";
+    background: linear-gradient(90deg, #0000, #fff6, #0000);
+    width: 100%;
+    height: 100%;
+    transition: left 0.6s;
+    position: absolute;
+    top: 0;
+    left: -100%;
+}
+
+.shiny-btn:hover::before {
+    left: 100%;
+}
+
+.shiny-start {
+    background-color: var(--main-color);
+    color: var(--color-dark);
+    border: transparent;
+}
+
+.shiny-start:hover {
+    background-color: #a8d321;
+}
+
+/* end of button */
+
+/* start of hero section */
+.header {
+    min-height: 100vh;
+    padding-top: 150px;
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.88)), url(../images/hero-bg.jpg);
+}
+
+
+span {
+    color: var(--main-color);
+    display: block;
+}
+
+.hero-image img {
+    aspect-ratio: 16/9;
+    border: .25rem solid var(--main-color);
+}
+
+.header p {
+    color: var(--color-gray);
+    font-size: 10px;
+
+}
+
+.tournaments {
+    color: var(--main-color);
+    border: 0.125rem solid var(--main-color);
+    background-color: transparent;
+}
+
+.tournaments:hover {
+    color: var(--color-dark);
+    background-color: var(--main-color);
+}
+
+
+
+.custom {
+    border: 1px solid gray;
+    background-color: var(--bg-color);
+    position: absolute;
+    bottom: 1.5rem;
+    left: -5px;
+}
+
+.header .custom p {
+    font-size: 12px;
+    line-height: 1rem;
+    color: #848C98;
+}
+
+.custom span {
+    font-size: 1.25rem;
+}
+
+/*  end of header section */
+/* related for all sections */
+h2 {
+
+    font-size: 3rem;
+
+}
+
+section .title span {
+    letter-spacing: .1875rem;
+    font-size: 16px;
+}
+
+section .title span::before {
+    content: "";
+    background-image: linear-gradient(to right, #cbfe1c, #cbfe1c, transparent);
+    width: 64px;
+    height: 2px;
+    position: absolute;
+    top: 35.3%;
+    left: 65%;
+    transform: translateY(-50%);
+}
+
+section .title span::after {
+    content: "";
+    background-image: linear-gradient(to right, #cbfe1c, #cbfe1c, transparent);
+    width: 64px;
+    height: 2px;
+    position: absolute;
+    top: 28.6%;
+    left: 23.5%;
+    rotate: 180deg;
+}
+
+/* start of secion our games */
+section {
+    background-color: var(--bg-color-main);
+}
+
+.inner img {
+    transition: all 0.3s;
+}
+
+.inner:hover img {
+    transform: scale(1.1);
+
+}
+
+.inner {
+    aspect-ratio: 12/10;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.inner:hover {
+    border: 2px solid var(--main-color);
+}
+
+.inner::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(203, 254, 28, 0.75) 0%,
+            rgba(203, 254, 28, 0.25) 40%,
+            rgba(203, 254, 28, 0.1) 65%,
+            rgba(203, 254, 28, 0) 85%);
+    opacity: 0;
+    transition: opacity 0.4s;
+    z-index: 10;
+}
+
+.inner:hover::before {
+    opacity: 1;
+}
+
+.inner span {
+    display: inline-block;
+    color: white;
+}
+
+.content-bottom {
+    position: absolute;
+    bottom: 12px;
+    left: 32px;
+    font-size: 18px;
+    color: black;
+    transform: translateY(150%);
+    transition: all 0.3s;
+    z-index: 50;
+}
+
+.inner i {
+    color: var(--main-color);
+}
+
+.content-top {
+    position: absolute;
+    top: 12px;
+    left: 20px;
+    transform: translateY(-200%);
+    transition: all 0.3s;
+}
+
+.inner:hover .content-top {
+    transform: translateX(0);
+}
+
+.inner:hover .content-bottom {
+    transform: translateX(0%);
+    transform: translatey(-50%);
+
+}
+
+.content-top span {
+    background-color: #2f461ea4;
+    border-radius: 1.5rem;
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+.arrow .view-all {
+    background-color: var(--bg-color-main);
+    color: var(--main-color);
+    font-size: 16px;
+    border: 2px solid var(--main-color);
+    transition: all 0.3s;
+}
+
+.arrow .view-all:hover {
+    background-color: var(--main-color);
+    color: black;
+}
+
+.arrow button {
+    background-color: var(--color-dark);
+    color: #99a1af;
+    border: 2px solid #364153;
+    padding: 12px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    transition: all 0.3s;
+}
+
+.arrow button:hover {
+    color: var(--main-color);
+    border-color: var(--main-color);
+}
+
+section span i {
+    color: white;
+    opacity: 1;
+    transition: all 0.3s;
+}
+
+section span i:hover {
+    color: var(--main-color);
+}
+
+/* end of section our games */
+/* start of section what we do */
+
+.cards {
+    background-color: #1A1A1A;
+    aspect-ratio: 1/1;
+    transition: all 0.3s;
+    border: 0.0625rem solid #1e2939;
+    position: relative;
+}
+
+.cards:hover {
+    border-color: var(--main-color);
+}
+
+.cards:hover::before {
+    transform: translate(0);
+}
+
+.cards:hover::after {
+    transform: translate(0);
+}
+
+.card_icon {
+    color: black;
+    background-color: #1E2939;
+    transition: all 0.3s;
+}
+
+.cards:hover .card_icon {
+    background-color: var(--main-color);
+}
+
+.cards:hover i {
+    color: black;
+}
+
+.card_content h4 {
+    font-size: 1.25rem;
+}
+
+.cards::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-bottom: 18px solid var(--main-color);
+    rotate: -45deg;
+    position: absolute;
+    left: 12px;
+    top: 16px;
+    transform: translateX(-300%);
+    transform: translatey(-300%);
+    transition: all 0.3s;
+
+}
+
+.cards::after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-bottom: 18px solid var(--main-color);
+    rotate: 135deg;
+    position: absolute;
+    right: 12px;
+    bottom: 16px;
+    transform: translateX(-300%);
+    transform: translatey(-300%);
+    transition: all 0.3s;
+
+}
+
+.what h3{
+    font-size: 2.8rem;
+}
+.what h3 p{
+    font-size: 2.8rem;
+    color: var(--main-color);
+}
+/* end of section what we do */
+/* start of section animation */
+.scroll{
+    background-image: radial-gradient(
+        ellipse 45% 45% at center,
+        var(--main-color) 0%,
+      #475916 50%,
+        #0b0e13 100%
+    );
+padding: 50px 0px;
+}
+
+.scroll img{
+    width:100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.section-scroll{
+  padding-top: 25px;
+  animation-name: scroll;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.scroll-reverse{
+    padding-bottom: 25px;
+    animation-name: scroll-back;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+/* animation */
+
+@keyframes scroll{
+    0%{
+        transform: translatex(-10%);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+@keyframes scroll-back{
+    0%{
+        transform: translateX(-50%);
+    }
+    100%{
+        transform: translateX(-10%);
+    }
+}
+
+
+.scroll::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;    
+    background-image: 
+   linear-gradient(to right, #0b0e13 0%, transparent 150px), 
+    linear-gradient(to left, #0b0e13 0%, transparent 150px);
+    
+    background-position: left center, right center;
+}
+.scroll::before{
+    content:"";
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--main-color) 20%,
+        var(--main-color) 80%, transparent
+
+    );
+    width: 80%;
+    max-width: 600px;
+    height: 2px;
+    box-shadow:
+    0 0 10px var(--main-color),
+    0 0 20px #cbfe1c4d;
+    position: absolute;
+  top:5%;
+    left: 50%;
+    transform: translate(-50%);
+}
+/* end of section animation */
+/* start of section our team */
+.our-team-image img{
+    aspect-ratio: 1/1;
+    transition: all 0.3s;
+    background: rgba(255,255,255,0.2);
+
+}
+
+.our-team-image::before {
+    content: ""; 
+    position: absolute;
+    inset: 0;
+    backdrop-filter: grayscale(100%) brightness(0.9); 
+    z-index: 99;
+    transition: all 0.9s ;
+}
+
+.our-team-image:hover::before {
+    transform: translateY(-100%);
+}
+.our-team-image .content{
+    z-index: 10;
+    position: absolute;
+    bottom:0%;
+    left: 0%;
+}
+.content .info-side h4{
+    font-size: 1.25rem;
+}
+.content .info-side span{
+    font-size: 0.875rem;
+}
+.content .info-side p{
+    font-size: 0.75rem;
+    color: var(--color-gray-400);
+}
+.content .tag-side span{
+    font-size: 1.125rem;
+    color: var(--main-color);
+transform: rotate(90deg)  translateX(20%);
+}
+ .title p{
+font-size: 1.25rem;
+color: var(--color-gray-400);
+}
+
+/* end of section our team */
+/* section contact us */
+
+.contact{
+    background-color:#0F1624;
+}
+.card-contact{
+    background-color: #1E2939;
+
+}
+.fa-circle{
+    color: var(--main-color);
+
+}
+
+.fa-phone , .fa-location-dot , .fa-envelope {
+    color: black;
+      font-size: 25px;
+    pointer-events: none;
+ }
+
+.contact-text h4{
+    font-size: 1.25rem;
+}
+.contact-text p{
+color: var(--color-gray-400)
+}
+.another-card{
+    background: linear-gradient(90deg, #D4FF2B 0%, #47E666 100%);;
+}
+.fa-youtube , .fa-instagram , .fa-x-twitter ,.fa-discord {
+    color: var(--main-color);
+    font-size: 18px;
+    transition: all 0.3s;
+}
+.fa-youtube:hover, .fa-instagram:hover , .fa-x-twitter:hover ,.fa-discord:hover {
+    background-color: rgba(212, 255, 43, 0.2);;
+}
+.another-card h4{
+    font-size: 1.5rem;
+}
+.form-card{
+    background-color: #1E2939;
+}
+label{
+    color: var(--color-gray);
+}
+
+.form-control ,.form-select{
+    background-color: #364153;
+    color: white;
+    border: 1px solid var(--color-gray-border);
+    
+
+}
+#Message.form-control {
+    background-color: #364153; ; 
+
+}
+
+    .form-control::placeholder{
+        color: var(--color-gray-400);
+    }
+  .form-check-label{
+            color: var(--color-gray-400);
+
+  }
+    .form-control:focus, 
+.form-select:focus {
+        background-color: #364153; 
+
+    border-color: var(--main-color);
+    box-shadow: 0 0 2px var(--main-color);
+}
+.contact-items h5{
+    font-size: 1.5625rem;
+    color: var(--main-color);
+}
+.contact-items i{
+    font-size: 20px;
+    color: var(--main-color);
+    font-weight: 500;
+}
+.contact-items p{
+    color: var(--color-gray-400);
+} 
+/* end of section contact us */
+/* start of section footer */
+
+/* end of section footer */
+.footer-title h3{
+font-size: 18px;
+}
+.footer-body p{
+        color: var(--color-gray-400);
+}
+.footer-icons i{
+    font-size: 20px;
+        color: var(--color-gray-400);
+
+}
+.footer-icons i:hover{
+    color: var(--main-color);
+    background-color: black;
+}
+.footer-head h3{
+  font-size: 1.25rem;
+}
+
+
+.footer-body li{
+    color: var(--color-gray-400);
+    transform:all 0.3s;
+}
+.footer-body li:hover{
+    color: var(--main-color);
+}
+.footer-bottom{
+    color: var(--color-gray-400);
+    transform:all 0.3s;
+}
+.footer-right p:hover{
+    color: var(--main-color);
+}
